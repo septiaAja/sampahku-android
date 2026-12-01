@@ -1,0 +1,21 @@
+# Android Studio
+*.iml
+.idea/
+.gradle/
+local.properties
+
+# Build files
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Secret credentials - DO NOT COMMIT
+*.jks
+*.keystore
+keystore.properties
+
+# OS generated files
+.DS_Store
+Thumbs.db
+app/google-services.json

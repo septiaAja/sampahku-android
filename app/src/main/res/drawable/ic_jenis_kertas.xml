@@ -1,0 +1,36 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="80dp"
+    android:height="80dp"
+    android:viewportWidth="80"
+    android:viewportHeight="80">
+
+    <!-- Kardus Cokelat Terbuka di Bawah -->
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M12,38 L40,48 L68,38 L40,28 Z" />
+    <path
+        android:fillColor="#6D4C41"
+        android:pathData="M12,38 V68 L40,78 V48 Z" />
+    <path
+        android:fillColor="#5D4037"
+        android:pathData="M40,48 V78 L68,68 V38 Z" />
+
+    <!-- Tumpukan Kertas Putih & Koran -->
+    <path
+        android:fillColor="#ECEFF1"
+        android:pathData="M18,16 H36 V38 H18 Z" />
+    <path
+        android:fillColor="#CFD8DC"
+        android:pathData="M22,10 H42 V38 H22 Z" />
+    <path
+        android:fillColor="#D7CCC8"
+        android:pathData="M42,12 L58,26 V38 H42 Z" />
+
+    <!-- Gulungan Surat Kabar -->
+    <path
+        android:fillColor="#B0BEC5"
+        android:pathData="M28,6 A5,8 0 0,1 38,6 V38 H28 Z" />
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M30,12 H36 V14 H30 Z M30,18 H36 V20 H30 Z M30,24 H36 V26 H30 Z" />
+</vector>

@@ -1,0 +1,56 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="80dp"
+    android:height="80dp"
+    android:viewportWidth="80"
+    android:viewportHeight="80">
+
+    <!-- Roda Hitam di Bawah -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M24,70 A4,4 0 0,1 16,70 A4,4 0 0,1 24,70 Z M64,70 A4,4 0 0,1 56,70 A4,4 0 0,1 64,70 Z" />
+
+    <!-- Bak Sampah Logam Kuning Cerah -->
+    <path
+        android:fillColor="#FFCA28"
+        android:pathData="M18,42 H62 L58,70 H22 Z" />
+    <path
+        android:fillColor="#FBC02D"
+        android:pathData="M15,38 H65 V43 H15 Z" />
+
+    <!-- Teks METAL Putih -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,54 H27 V62 H24 Z M29,54 H34 V56 H31 V57 H33 V59 H31 V62 H29 Z M36,54 H41 V56 H39 V62 H38 V56 H36 Z M43,54 H48 V62 H43 Z M49,54 H52 V60 H55 V62 H49 Z" />
+
+    <!-- Benda-benda Logam Melayang di Atas (Kaleng, Wajan, Gunting, Pisau) -->
+    <!-- Wajan Perak -->
+    <path
+        android:fillColor="#CFD8DC"
+        android:pathData="M38,12 A10,10 0 0,1 58,12 A10,10 0 0,1 38,12 Z" />
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M58,10 L68,6 L70,8 L60,12 Z" />
+
+    <!-- Gunting Merah -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M24,10 L34,22 M34,10 L24,22"
+        android:strokeColor="#E53935"
+        android:strokeWidth="3" />
+
+    <!-- Kaleng Minuman Kuning Perak -->
+    <path
+        android:fillColor="#FFE082"
+        android:pathData="M52,18 H62 V30 H52 Z" />
+    <path
+        android:fillColor="#FFCA28"
+        android:pathData="M52,18 A5,2 0 0,1 62,18 A5,2 0 0,1 52,18" />
+
+    <!-- Pisau Dapur -->
+    <path
+        android:fillColor="#ECEFF1"
+        android:pathData="M22,28 L36,24 L34,30 L20,32 Z" />
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M14,32 L20,32 L18,34 L12,34 Z" />
+</vector>
