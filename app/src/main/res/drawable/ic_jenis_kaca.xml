@@ -1,0 +1,40 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="80dp"
+    android:height="80dp"
+    android:viewportWidth="80"
+    android:viewportHeight="80">
+
+    <!-- Roda Hitam di Bawah -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M26,70 A4,4 0 0,1 18,70 A4,4 0 0,1 26,70 Z M62,70 A4,4 0 0,1 54,70 A4,4 0 0,1 62,70 Z" />
+
+    <!-- Bak Sampah Kaca Hijau -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M20,40 H60 L56,70 H24 Z" />
+    <path
+        android:fillColor="#388E3C"
+        android:pathData="M17,36 H63 V41 H17 Z" />
+
+    <!-- Teks GLASS Putih -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M26,52 H32 V54 H28 V56 H32 V60 H26 Z M34,52 H36 V60 H40 V62 H34 Z M42,52 H47 V60 H42 Z M49,52 H54 V56 H51 V57 H54 V60 H49 Z" />
+
+    <!-- Botol-botol & Gelas Kaca Melayang di Atas -->
+    <!-- Botol Hijau Berdiri -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M22,8 H26 V14 H22 Z M20,14 H28 V30 H20 Z" />
+
+    <!-- Botol Cokelat Miring -->
+    <path
+        android:fillColor="#6D4C41"
+        android:pathData="M38,20 H42 V26 H38 Z M36,26 H44 V38 H36 Z" />
+
+    <!-- Pecahan & Gelas Kaca Transparan -->
+    <path
+        android:fillColor="#E0F7FA"
+        android:pathData="M28,24 L34,16 L38,26 Z M48,10 L56,18 L46,22 Z" />
+</vector>

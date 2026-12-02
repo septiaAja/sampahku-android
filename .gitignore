@@ -1,0 +1,13 @@
+*.iml
+.gradle
+local.properties
+.idea
+build/
+/captures
+
+# Kunci rahasia - JANGAN pernah di-commit
+*.jks
+*.keystore
+keystore.properties
+
+app/google-services.json

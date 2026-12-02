@@ -1,0 +1,52 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Shadow di Bawah Kardus -->
+    <path
+        android:fillColor="#1A000000"
+        android:pathData="M20,105 C40,112 80,112 100,105 C110,100 10,100 20,105 Z" />
+
+    <!-- Bodi Utama Kardus Cokelat Terbuka HD -->
+    <!-- Sisi Kiri -->
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M20,50 L60,68 V100 L20,80 Z" />
+
+    <!-- Sisi Kanan -->
+    <path
+        android:fillColor="#6D4C41"
+        android:pathData="M60,68 L100,50 V80 L60,100 Z" />
+
+    <!-- Bagian Dalam Kardus -->
+    <path
+        android:fillColor="#4E342E"
+        android:pathData="M20,50 L60,35 L100,50 L60,68 Z" />
+
+    <!-- Penutup Kardus Terbuka Kiri -->
+    <path
+        android:fillColor="#A1887F"
+        android:pathData="M20,50 L5,28 L45,15 L60,35 Z" />
+
+    <!-- Penutup Kardus Terbuka Kanan -->
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M100,50 L115,28 L75,15 L60,35 Z" />
+
+    <!-- Penutup Depan Kiri -->
+    <path
+        android:fillColor="#BCAAA4"
+        android:pathData="M20,50 L60,68 L60,82 L10,62 Z" />
+
+    <!-- Penutup Depan Kanan -->
+    <path
+        android:fillColor="#A1887F"
+        android:pathData="M60,68 L100,50 L110,62 L60,82 Z" />
+
+    <!-- Simbol Paket Putih HD -->
+    <path
+        android:fillColor="#E0D7D3"
+        android:pathData="M55,75 L60,70 L65,75 H62 V82 H58 V75 Z" />
+</vector>

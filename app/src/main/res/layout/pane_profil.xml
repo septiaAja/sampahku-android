@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:scrollbars="none">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="170dp">
+        <ImageView android:layout_width="match_parent" android:layout_height="150dp" android:scaleType="fitXY" android:src="@drawable/ill_wave" android:contentDescription="@null" />
+        <FrameLayout android:layout_width="108dp" android:layout_height="108dp" android:layout_gravity="top|center_horizontal" android:layout_marginTop="40dp">
+            <ImageView android:id="@+id/imgAvatar" android:layout_width="108dp" android:layout_height="108dp" android:background="@drawable/bg_avatar" android:clipToOutline="true" android:scaleType="centerCrop" android:contentDescription="@string/cd_foto_profil" />
+            <TextView android:id="@+id/tvInitial" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" tools:text="S" android:textColor="#FFFFFF" android:textSize="42sp" android:textStyle="bold" />
+        </FrameLayout>
+    </FrameLayout>
+    <TextView android:id="@+id/tvProfNama" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:textColor="#14212B" android:textSize="21sp" android:textStyle="bold" />
+    <TextView android:id="@+id/tvProfEmail" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:gravity="center" android:textColor="#6B7785" android:textSize="13sp" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+    <com.google.android.material.card.MaterialCardView android:id="@+id/rowEdit" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:clickable="true" android:focusable="true" app:cardCornerRadius="22dp" app:cardElevation="2dp" app:cardBackgroundColor="#FFFFFF" app:strokeWidth="0dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:padding="14dp">
+            <ImageView android:layout_width="46dp" android:layout_height="46dp" android:background="@drawable/bg_circle_mint" android:padding="12dp" android:src="@drawable/ic_pencil" android:contentDescription="@string/title_edit_profil" />
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="14dp" android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/title_edit_profil" android:textColor="#14212B" android:textSize="15sp" android:textStyle="bold" />
+                <TextView android:id="@+id/tvEditSub" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/subtitle_edit_profil" android:textColor="#6B7785" android:textSize="12sp" />
+            </LinearLayout>
+            <ImageView android:layout_width="22dp" android:layout_height="22dp" android:src="@drawable/ic_chevron" android:contentDescription="@string/cd_buka" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.card.MaterialCardView android:id="@+id/rowPass" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:clickable="true" android:focusable="true" app:cardCornerRadius="22dp" app:cardElevation="2dp" app:cardBackgroundColor="#FFFFFF" app:strokeWidth="0dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:padding="14dp">
+            <ImageView android:layout_width="46dp" android:layout_height="46dp" android:background="@drawable/bg_circle_mint" android:padding="12dp" android:src="@drawable/ic_lock" android:contentDescription="@string/title_keamanan_akun" />
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="14dp" android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/title_keamanan_akun" android:textColor="#14212B" android:textSize="15sp" android:textStyle="bold" />
+                <TextView android:id="@+id/tvPassSub" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/subtitle_keamanan_akun" android:textColor="#6B7785" android:textSize="12sp" />
+            </LinearLayout>
+            <ImageView android:layout_width="22dp" android:layout_height="22dp" android:src="@drawable/ic_chevron" android:contentDescription="@string/cd_buka" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.card.MaterialCardView android:id="@+id/rowTentang" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:clickable="true" android:focusable="true" app:cardCornerRadius="22dp" app:cardElevation="2dp" app:cardBackgroundColor="#FFFFFF" app:strokeWidth="0dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:padding="14dp">
+            <ImageView android:layout_width="46dp" android:layout_height="46dp" android:background="@drawable/bg_circle_mint" android:padding="12dp" android:src="@drawable/ic_info" android:contentDescription="@string/title_tentang_aplikasi" />
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="14dp" android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/title_tentang_aplikasi" android:textColor="#14212B" android:textSize="15sp" android:textStyle="bold" />
+                <TextView android:id="@+id/tvTentangSub" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/versi_1_0" android:textColor="#6B7785" android:textSize="12sp" />
+            </LinearLayout>
+            <ImageView android:layout_width="22dp" android:layout_height="22dp" android:src="@drawable/ic_chevron" android:contentDescription="@string/cd_buka" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnLogout" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="18dp" android:text="@string/btn_logout" android:textSize="16sp" android:textStyle="bold" app:icon="@drawable/ic_logout" app:iconTint="@null" app:iconGravity="textStart" app:cornerRadius="28dp" app:backgroundTint="#1E9C62" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnKeluar" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="10dp" android:text="@string/btn_keluar" android:textColor="#B91C1C" android:textSize="16sp" android:textStyle="bold" app:icon="@drawable/ic_power" app:iconTint="@null" app:iconGravity="textStart" app:cornerRadius="28dp" app:strokeColor="#E7B4B4" />
+    </LinearLayout>
+</LinearLayout>
+</ScrollView>

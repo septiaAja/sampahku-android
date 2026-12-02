@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/bg_onboarding">
+
+    <FrameLayout
+        android:layout_width="0dp" android:layout_height="0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout android:id="@+id/page1" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:orientation="vertical" android:padding="24dp">
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+                <ImageView
+                    android:id="@+id/btnBack1"
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:background="@drawable/bg_circle_white"
+                    android:padding="10dp"
+                    android:src="@drawable/ic_back"
+                    android:contentDescription="@string/btn_kembali"
+                    android:clickable="true"
+                    android:focusable="true" />
+                <Space android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" />
+                <TextView android:id="@+id/btnNext" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:padding="8dp" android:text="@string/next"
+                    android:textColor="@color/green_primary" android:textStyle="bold" android:textSize="14sp" />
+            </LinearLayout>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp"
+                android:text="@string/pilah_sampah" android:textColor="@color/green_primary" android:textSize="32sp" android:textStyle="bold" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/jadi_lebih_seru" android:textColor="@color/text_primary" android:textSize="32sp" android:textStyle="bold" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp"
+                android:text="@string/ubah_kebiasaan_membuang_sampah"
+                android:textColor="@color/text_secondary" android:textSize="14sp" android:lineSpacingExtra="3dp" />
+            <Space android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+            <ImageView android:layout_width="match_parent" android:layout_height="260dp"
+                android:src="@drawable/ill_bin" android:contentDescription="@string/cd_ilustrasi_tempat_sampah_daur" />
+        </LinearLayout>
+
+        <ScrollView android:id="@+id/page2" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:visibility="gone" android:fillViewport="true">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="24dp">
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:layout_marginTop="8dp">
+                    <ImageView
+                        android:id="@+id/btnBack2"
+                        android:layout_width="44dp"
+                        android:layout_height="44dp"
+                        android:background="@drawable/bg_circle_white"
+                        android:padding="10dp"
+                        android:src="@drawable/ic_back"
+                        android:contentDescription="@string/btn_kembali"
+                        android:clickable="true"
+                        android:focusable="true" />
+                </LinearLayout>
+
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/setiap" android:textColor="@color/text_primary" android:textSize="32sp" android:textStyle="bold" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/sampah" android:textColor="#F5A524" android:textSize="32sp" android:textStyle="bold" />
+                </LinearLayout>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="@string/punya_nilai" android:textColor="@color/text_primary" android:textSize="32sp" android:textStyle="bold" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp"
+                    android:text="@string/kenali_jenis_sampah_catat"
+                    android:textColor="@color/text_secondary" android:textSize="14sp" />
+
+                <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp" app:cardBackgroundColor="#DFF3E6" app:cardCornerRadius="16dp" app:cardElevation="0dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/kenali_jenis_sampah" android:textStyle="bold" android:textColor="@color/green_dark" android:textSize="16sp" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="@string/kenali_kategori_plastik_kertas" android:textColor="@color/text_secondary" android:textSize="13sp" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp" app:cardBackgroundColor="@color/orange_soft" app:cardCornerRadius="16dp" app:cardElevation="0dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/catat_setoran" android:textStyle="bold" android:textColor="@color/text_primary" android:textSize="16sp" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="@string/kelola_data_setoran_sampah" android:textColor="@color/text_secondary" android:textSize="13sp" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp" app:cardBackgroundColor="#DCE8FF" app:cardCornerRadius="16dp" app:cardElevation="0dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/pantau_statistik" android:textStyle="bold" android:textColor="@color/blue_accent" android:textSize="16sp" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="@string/lihat_total_setoran_dan" android:textColor="@color/text_secondary" android:textSize="13sp" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.button.MaterialButton android:id="@+id/btnStart2"
+                    android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="28dp"
+                    android:text="@string/mulai_sekarang" android:textColor="@color/white" app:cornerRadius="16dp" app:backgroundTint="@color/green_primary" />
+            </LinearLayout>
+        </ScrollView>
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
